@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login — Demo Auth</title>
+
+  <!-- link shared stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- identify page using a data attribute -->
+  <div class="wrap" data-page="login">
+    <div class="card" role="region" aria-label="Login form">
+      <h1>Sign in to your account</h1>
+      <p class="lead">Enter your username and password to continue.</p>
+
+      <!-- login form -->
+      <form id="loginForm" novalidate>
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" placeholder="e.g. jane.doe" autocomplete="username" />
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" />
+        </div>
+
+        <!-- inline error message -->
+        <div id="errorMessage" class="error-message" role="alert" aria-live="polite" hidden></div>
+
+        <div class="helper" aria-hidden="true">
+          <span></span>
+          <!-- link to signup page -->
+          <a href="signup.html">Create account</a>
+        </div>
+
+        <div>
+          <button type="submit" class="btn">Login</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- shared script -->
+  <script src="script.js" defer></script>
+</body>
+</html>

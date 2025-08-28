@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign Up — Royal Demo Auth</title>
+
+  <!-- Link shared stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap" data-page="signup">
+    <div class="card" role="region" aria-label="Sign up form">
+      <h1>Create a new account</h1>
+      <p class="lead">Sign up with a username and password (demo only).</p>
+
+      <!-- Signup form -->
+      <form id="signupForm" novalidate>
+        <div class="input-group">
+          <label for="su-username">Username</label>
+          <input id="su-username" name="su-username" type="text" placeholder="Choose a username" autocomplete="username" />
+        </div>
+
+        <div class="input-group">
+          <label for="su-password">Password</label>
+          <input id="su-password" name="su-password" type="password" placeholder="Choose a password" autocomplete="new-password" />
+        </div>
+
+        <div class="input-group">
+          <label for="su-password-confirm">Confirm password</label>
+          <input id="su-password-confirm" name="su-password-confirm" type="password" placeholder="Re-enter password" autocomplete="new-password" />
+        </div>
+
+        <!-- Inline message area (success or error) -->
+        <div id="signupMessage" class="error-message" role="alert" aria-live="polite" hidden></div>
+
+        <div class="helper" aria-hidden="true">
+          <span></span>
+          <a href="index.html">Back to login</a>
+        </div>
+
+        <div>
+          <button type="submit" class="btn">Create account</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

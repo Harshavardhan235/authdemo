@@ -1,0 +1,150 @@
+/* style.css - shared visual styling */
+
+/* Theme variables */
+:root{
+  --bg: #f4f7fb;
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --radius: 12px;
+  --shadow: 0 8px 24px rgba(32, 41, 58, 0.08);
+  --error: #b91c1c;
+}
+
+/* Basic page styles */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: radial-gradient(1200px 400px at 10% 10%, rgba(37,99,235,0.06), transparent),
+              radial-gradient(1000px 350px at 90% 90%, rgba(16,185,129,0.03), transparent),
+              var(--bg);
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Center wrapper */
+.wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* Card */
+.card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255,255,255,0.96);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 28px;
+  border: 1px solid rgba(17,24,39,0.04);
+  box-sizing: border-box;
+}
+
+/* Header */
+.card h1 {
+  margin: 0 0 10px 0;
+  font-size: 1.25rem;
+}
+.card p.lead {
+  margin: 0 0 18px 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Form layout */
+form {
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  color: #374151;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.input-group { display:flex; flex-direction:column; }
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  background: #fff;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+  outline: none;
+  transition: box-shadow .15s ease, border-color .15s ease, transform .05s ease;
+}
+input::placeholder { color: #9ca3af; }
+input:focus {
+  box-shadow: 0 6px 22px rgba(37,99,235,0.08);
+  border-color: rgba(37,99,235,0.9);
+  transform: translateY(-1px);
+}
+
+/* Inline message (error or success) */
+.error-message {
+  margin-top: 2px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(185,28,28,0.08);
+  color: var(--error);
+  border: 1px solid rgba(185,28,28,0.16);
+  font-size: 0.95rem;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.95rem;
+  background: linear-gradient(180deg, var(--accent), #1e40af);
+  color: white;
+  box-shadow: 0 6px 18px rgba(37,99,235,0.18);
+  text-align: center;
+  display:inline-block;
+  transition: transform .08s ease, box-shadow .12s ease, opacity .12s ease;
+}
+.btn:active { transform: translateY(1px); }
+.btn:focus { outline: 3px solid rgba(37,99,235,0.12); }
+
+/* link-style button for logout */
+.btn-link {
+  display:inline-block;
+  padding:10px 14px;
+  background:#fff;
+  color:var(--accent);
+  border-radius:8px;
+  border:1px solid rgba(37,99,235,0.12);
+  text-decoration:none;
+  font-weight:700;
+}
+
+/* Helper row */
+.helper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.helper a { color: var(--accent); text-decoration:none; font-weight:600; }
+
+/* Responsive */
+@media (max-width: 480px) {
+  .card { padding: 20px; border-radius: 10px; }
+  .card h1 { font-size: 1.125rem; }
+}
